@@ -1,0 +1,26 @@
+## Игнорировать результаты компиляции и сборки
+[Bb]in
+[Oo]bj
+[Ll]og
+
+## Visual Studio
+.vs/
+*.user
+*.suo
+*.userprefs
+*.sln.docstates
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+*.DotSettings.user
+
+## VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+## NuGet Packages
+packages/
+
+## Тестовые результаты
+[Tt]est[Rr]esult*/
